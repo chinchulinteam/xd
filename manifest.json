@@ -1,0 +1,29 @@
+{
+  "modpack_version": "1.0.0",
+  "mensaje": "Test",
+
+  "delete": [
+    { "filename": "AI-Improvements-1.20-0.5.2.jar",         "folder": "mods" }
+  ],
+
+  "files": [
+    {
+      "filename": "1.20.1.SecurityCraft.v1.10.1.jar",
+      "folder":   "mods",
+      "url":      "https://github.com/chinchulinteam/xd/releases/download/1.0/1.20.1.SecurityCraft.v1.10.1.jar",
+      "md5":      "9299326e13fa4f10c377ea6b26c771f9"
+    },
+    {
+      "filename": "VisibleOres2.10.zip",
+      "folder":   "resourcepacks",
+      "url":      "https://github.com/chinchulinteam/xd/releases/download/1.0/VisibleOres2.10.zip",
+      "md5":      "12c83de113839e0251c3aa68034470dc"
+    },
+    {
+      "filename": "ComplementaryReimagined_r5.6.1.zip",
+      "folder":   "shaderpacks",
+      "url":      "https://github.com/chinchulinteam/xd/releases/download/1.0/ComplementaryReimagined_r5.6.1.zip",
+      "md5":      "04c822b2da584e21745869190ac653e6"
+    }
+  ]
+}
